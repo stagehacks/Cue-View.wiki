@@ -35,4 +35,10 @@ You are now ready to set up Cue View.
 
 # Setting up Cue View
 You will need the IP address of your console (can be the primary or backup or client).
+1. Create a new EOS device by selecting the **+** icon in the sidebar.
+2. Enter any name to identify your new device.
+3. Enter the IP address for your console. Enter the port as 3037, unless you have set a custom one on EOS.
+![Adding a new device in Cue View.](https://github.com/user-attachments/assets/dde91c45-c30a-4ff6-ba31-7d747c643f29)
 
+
+4. Optionally, you can add a specific cue list to monitor. By default, all cue lists will be displayed. For example, to show the defult of list 1/ on EOS, simply enter 1.
