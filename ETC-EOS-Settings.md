@@ -17,7 +17,7 @@ Open your EOS settings to ensure that **Third Party OSC** is enabled.
 
 3. Enable **Third Party OSC** on the network you intend to run Cue View On. You can enable it on multiple networks if required.
 
-You are now ready to set up Cue View. [Setting Up Cue View For EOS]() **~~Link to Come~~**
+You are now ready to set up Cue View.
 
 ## Working with EOS v3.1 and Earlier.
 ETC EOS version 3.1 has been superseded. You are recommended to updates as soon as possible.
@@ -31,4 +31,8 @@ ETC EOS version 3.1 has been superseded. You are recommended to updates as soon 
 
 _If a custom port is desired, you can specify it under **OSC TCP Server Ports**._
 
-You are now ready to set up Cue View. [Setting Up Cue View For EOS]() **~~Link to Come~~**
+You are now ready to set up Cue View.
+
+# Setting up Cue View
+You will need the IP address of your console (can be the primary or backup or client).
+
