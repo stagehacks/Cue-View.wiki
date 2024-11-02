@@ -25,7 +25,7 @@ ETC EOS version 3.1 has been superseded. You are recommended to updates as soon 
 1. Exit to the Shell, and navigate to **Network**.
 2. Enable TCP OSC. The TCP format should be **TCP Format for OSC 1.1 (SLIP)**.
 3. Enable Third Party OSC. If **Third Party OSC** is not available, EOS must be updated to 3.1 or newer.
-4. Exit from the Ehell and launch EOS.
+4. Exit from the Shell and launch EOS.
 5. Open the CIA by pressing **[Display]**. Navigate to **System Settings --> Show Control --> OSC**
 6. Enable OSC RX and OSC TX. All other fields may be left to defaults or blank.
 
