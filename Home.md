@@ -1,9 +1,9 @@
-## Welcome to the Cue-View wiki!
+Welcome to the Cue-View wiki!
 
-This hopefully will provide a guide for troubleshooting and setting up Cue View.
+This wiki provides a guide for troubleshooting and setting up Cue View. It's designed for those who might be new to Github as well as those looking for some guidance about setting up Cue View for the first time.
 
 
-This is still heavily in development. More contributions are welcome. 
+_This wiki is still heavily in development. More contributions are welcome._ 
 
 ## Installing
 Cue View is available for MacOS, Windows and Linux. Follow these steps to download it.
