@@ -34,7 +34,7 @@ As an alternative to searching your network you can also set up specific devices
 1. From the _Sidebar_ select the New Device Button, which looks like a +. If you can't see your _Sidebar_ on the lefthand side, simply toggle it on. To toggle it on, go to your menu bar and select **View -> Toggle Sidebar**.
 2. A list will display of different device types. Select the device type you are looking for. You can see a list of currently supported devices in the [Readme file on GitHub –>](https://github.com/stagehacks/Cue-View/blob/main/README.md)
 3. From the _Info Pallet_ in the _Sidebar_ you will now be able to input key information including:
-    * **Name of the device** – this is the nickname to use in Cue View.
+    * **Name** – The nickname to use for this device in Cue View.
     * **Type** – Using this dropdown menu you can simply change the device type at any time.
     * **Addr** – The IP Address of the device you are adding.
     * **Port** – The Port to listen to.
